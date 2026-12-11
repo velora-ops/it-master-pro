@@ -1,0 +1,6 @@
+{
+  "name": "IT Master Pro — Kişisel IT Akademi & 3D Lab",
+  "description": "Etkileşimli 3D donanım laboratuvarı, Windows 11 & VMware kurulum simülatörü, ağ terminali ve 19 modüllük kapsamlı Türkçe IT destek ve sistem yönetimi akademisi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
